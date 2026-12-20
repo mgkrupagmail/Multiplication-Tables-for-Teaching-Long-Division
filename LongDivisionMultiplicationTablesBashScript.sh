@@ -14,6 +14,7 @@
 # This table (and subtraction) is all a student needs to divide any number by 16.
 
 # Generate multiplication tables for divisors 2, 3, ..., largest_divisor (inclusive).
+# About 13 tables per page when max_rows_in_single_table=1
 largest_divisor=209
 
 max_rows_in_single_table=1 # this many rows in each table (ignoring the header)
