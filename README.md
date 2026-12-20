@@ -1,13 +1,13 @@
 <!-- # Multiplication-Tables-for-Teaching-Long-Division -->
 
-These multiplication tables are to help students learn/re-learn how to do long division. The tables look like this:
+These multiplication tables were created to help students learn/re-learn how to do long division. The [tables found in this `.pdf`](Divisors-2-to-999-Multiplication-Tables-Where-Each-Divisor-Has-Its-Own-Table.pdf) look like this:
 
 <img width="1122" height="124" alt="Multiplication-Table-For-16-Example-Screenshot" src="https://github.com/user-attachments/assets/d6d6b267-d96e-4536-86b9-c9e4e5128037" />
 
-The top row always has the digits 0 1 2 3 4 5 6 7 8 9 (because during each iteration of the long division algorithm, the student always writes 1 digit of the quotient/answer). 
+The top row always has the digits 0 1 2 3 4 5 6 7 8 9 (because during each iteration of the long division algorithm, the student always writes one digit of the quotient/answer). 
 This table (and subtraction) is all a student needs to divide any number by 16.
 
-There is also a more condensed version of these tables that like this:
+There is also [a more condensed version](Divisors-2-to-10000-Multiplication-Tables-10-Divisors-Per-Table.pdf) where the tables looks like this:
 
 <img width="1284" height="762" alt="Multiplication-Table-With-10-Rows-of-Multiples-Example-Screenshot" src="https://github.com/user-attachments/assets/440ea5c9-4d8e-4dd5-9ef9-aae72bf19210" />
 
