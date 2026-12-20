@@ -13,11 +13,11 @@ There is also [a more condensed version](Divisors-2-to-10000-Multiplication-Tabl
 
 # How to generate the LaTeX code using bash
 
-The bash script [`LongDivisionMultiplicationTablesBashScript.sh`](Multiplication-Tables-for-Teaching-Long-Division/LongDivisionMultiplicationTablesBashScript.sh) generates the LaTeX code for the tables.
+The bash script [`LongDivisionMultiplicationTablesBashScript.sh`](LongDivisionMultiplicationTablesBashScript.sh) generates the LaTeX code for the tables.
 
 ## On Linux
 
-On Linux, navigate to the folder where you downloaded [the bash script](Multiplication-Tables-for-Teaching-Long-Division/LongDivisionMultiplicationTablesBashScript.sh), give it execute permissions with `chmod +x LongDivisionMultiplicationTablesBashScript.sh`, and run it by typing `./LongDivisionMultiplicationTablesBashScript.sh`. To save the script's output into the file `myLaTeXfileName.tex` (instead of displaying it in the terminal), type the following instead:
+On Linux, navigate to the folder where you downloaded [the bash script](LongDivisionMultiplicationTablesBashScript.sh), give it execute permissions with `chmod +x LongDivisionMultiplicationTablesBashScript.sh`, and run it by typing `./LongDivisionMultiplicationTablesBashScript.sh`. To save the script's output into the file `myLaTeXfileName.tex` (instead of displaying it in the terminal), type the following instead:
 
 ```bash
 ./LongDivisionMultiplicationTablesBashScript.sh > myLaTeXfileName.tex
@@ -25,10 +25,10 @@ On Linux, navigate to the folder where you downloaded [the bash script](Multipli
 
 ## On Windows
 
-Here are 2 options for running [the bash script](Multiplication-Tables-for-Teaching-Long-Division/LongDivisionMultiplicationTablesBashScript.sh) on Windows:
+Here are 2 options for running [the bash script](LongDivisionMultiplicationTablesBashScript.sh) on Windows:
 
 * Option 1: Use a browser-based bash terminal like [OneCompiler](https://onecompiler.com/bash) or [online-ide](https://www.online-ide.com/online_bash_shell). Copy + Paste the script. Run it and copy the output.
-* Option 2: Install [Git for windows](https://git-scm.com/install/windows), navigate to the folder where you downloaded [the bash script](Multiplication-Tables-for-Teaching-Long-Division/LongDivisionMultiplicationTablesBashScript.sh), select "Open Git Bash here" from the context/right-click menu
+* Option 2: Install [Git for windows](https://git-scm.com/install/windows), navigate to the folder where you downloaded [the bash script](LongDivisionMultiplicationTablesBashScript.sh), select "Open Git Bash here" from the context/right-click menu
 
 <img width="313" height="425" alt="Open-Git-Bash-here-Screenshot" src="https://github.com/user-attachments/assets/6e4074d1-096a-450a-9f88-9b2826b424ec" />
 
